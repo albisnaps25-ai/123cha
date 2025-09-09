@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnlyFans Creator Landing Page</title>
+    <style>
+        /* Fonts - Using system sans-serif similar to OnlyFans */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #27272b;
+        }
+        
+        /* Colors from OnlyFans palette */
+        :root {
+            --primary-blue: #00aff0;
+            --secondary-blue: #018cf1;
+            --text-dark: #27272b;
+            --text-light: #ffffff;
+            --gray: #8a96a3;
+        }
+        
+        header {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 2em;
+            font-weight: bold;
+            font-style: italic; /* Mimic the cursive 'Fans' */
+        }
+        
+        .profile {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f8f8f8;
+        }
+        
+        .profile img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 2px solid var(--primary-blue);
+        }
+        
+        .profile h1 {
+            margin: 10px 0;
+            font-size: 1.8em;
+        }
+        
+        .profile p {
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+        
+        .subscribe-btn {
+            background-color: var(--primary-blue);
+            color: var(--text-light);
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .subscribe-btn:hover {
+            background-color: var(--secondary-blue);
+        }
+        
+        .photos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .photo-item img {
+            width: 100%;
+            height: auto;
+            filter: blur(8px); /* Blurred photos */
+            transition: filter 0.3s;
+        }
+        
+        .photo-item:hover img {
+            filter: blur(4px); /* Slightly less blur on hover */
+        }
+        
+        .photo-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--text-light);
+            font-size: 1.2em;
+            text-align: center;
+            background-color: rgba(0, 175, 240, 0.7);
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        
+        footer {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        footer a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .photos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">OnlyFans</div>
+    </header>
+    
+    <section class="profile">
+        <img src="https://via.placeholder.com/150?text=Profile+Pic" alt="Creator Profile Picture">
+        <h1>Your Favorite Creator</h1>
+        <p>Join me for exclusive content, behind-the-scenes, and more! Subscribe now to unlock everything.</p>
+        <a href="https://onlyfans.com/yourusername"><button class="subscribe-btn">Subscribe Now</button></a>
+    </section>
+    
+    <section class="photos">
+        <div class="photo-item">
+            <img src="https://via.placeholder.com/300x400?text=Photo+1" alt="Blurred Photo 1">
+            <div class="photo-overlay"><a href="https://onlyfans.com/yourusername" style="color: inherit; text-decoration: none;">Unlock</a></div>
+        </div>
+        <div class="photo-item">
+            <img src="https://via.placeholder.com/300x400?text=Photo+2" alt="Blurred Photo 2">
+            <div class="photo-overlay"><a href="https://onlyfans.com/yourusername" style="color: inherit; text-decoration: none;">Unlock</a></div>
+        </div>
+        <div class="photo-item">
+            <img src="https://via.placeholder.com/300x400?text=Photo+3" alt="Blurred Photo 3">
+            <div class="photo-overlay"><a href="https://onlyfans.com/yourusername" style="color: inherit; text-decoration: none;">Unlock</a></div>
+        </div>
+        <div class="photo-item">
+            <img src="https://via.placeholder.com/300x400?text=Photo+4" alt="Blurred Photo 4">
+            <div class="photo-overlay"><a href="https://onlyfans.com/yourusername" style="color: inherit; text-decoration: none;">Unlock</a></div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Your Creator. All rights reserved.</p>
+        <a href="https://twitter.com/yourusername">Twitter</a>
+        <a href="https://instagram.com/yourusername">Instagram</a>
+        <a href="https://onlyfans.com/terms">Terms</a>
+        <a href="https://onlyfans.com/privacy">Privacy</a>
+    </footer>
+</body>
+</html>
